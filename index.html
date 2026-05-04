@@ -1,0 +1,298 @@
+<!DOCTYPE html>
+<html lang="de">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Datenschutzerklärung – Happs</title>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Serif+Display:ital@0;1&family=DM+Sans:wght@300;400;500;600&display=swap" rel="stylesheet" />
+  <style>
+    :root {
+      --bg:       #FAFAF7;
+      --card:     #FFFFFF;
+      --border:   #EDE8DF;
+      --accent:   #7A9E7E;
+      --accent-soft: #EDF3EC;
+      --text:     #2C2416;
+      --muted:    #A0958A;
+      --blush:    #C9A0A0;
+    }
+
+    *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+
+    body {
+      background: var(--bg);
+      color: var(--text);
+      font-family: 'DM Sans', sans-serif;
+      font-weight: 400;
+      line-height: 1.75;
+      min-height: 100vh;
+    }
+
+    /* Decorative top stripe */
+    .stripe {
+      height: 4px;
+      background: linear-gradient(90deg, var(--blush), var(--accent), var(--blush));
+    }
+
+    header {
+      max-width: 680px;
+      margin: 0 auto;
+      padding: 56px 24px 32px;
+      text-align: center;
+    }
+
+    .logo {
+      display: inline-flex;
+      align-items: center;
+      gap: 10px;
+      background: var(--card);
+      border: 1px solid var(--border);
+      border-radius: 999px;
+      padding: 8px 20px 8px 14px;
+      margin-bottom: 32px;
+      box-shadow: 0 2px 8px rgba(44,36,22,0.06);
+    }
+
+    .logo-icon {
+      font-size: 22px;
+    }
+
+    .logo-text {
+      font-family: 'DM Serif Display', serif;
+      font-size: 18px;
+      color: var(--text);
+      letter-spacing: 0.02em;
+    }
+
+    h1 {
+      font-family: 'DM Serif Display', serif;
+      font-size: clamp(2rem, 5vw, 2.8rem);
+      line-height: 1.15;
+      color: var(--text);
+      margin-bottom: 12px;
+    }
+
+    h1 em {
+      color: var(--accent);
+      font-style: italic;
+    }
+
+    .subtitle {
+      color: var(--muted);
+      font-size: 15px;
+      margin-top: 8px;
+    }
+
+    .updated {
+      display: inline-block;
+      background: var(--accent-soft);
+      color: var(--accent);
+      font-size: 12px;
+      font-weight: 600;
+      padding: 4px 12px;
+      border-radius: 999px;
+      margin-top: 20px;
+      letter-spacing: 0.04em;
+      text-transform: uppercase;
+    }
+
+    main {
+      max-width: 680px;
+      margin: 0 auto;
+      padding: 0 24px 80px;
+    }
+
+    .card {
+      background: var(--card);
+      border: 1px solid var(--border);
+      border-radius: 20px;
+      padding: 28px 32px;
+      margin-bottom: 16px;
+      box-shadow: 0 2px 12px rgba(44,36,22,0.05);
+      animation: fadeUp 0.5s ease both;
+    }
+
+    .card:nth-child(2) { animation-delay: 0.05s; }
+    .card:nth-child(3) { animation-delay: 0.10s; }
+    .card:nth-child(4) { animation-delay: 0.15s; }
+    .card:nth-child(5) { animation-delay: 0.20s; }
+    .card:nth-child(6) { animation-delay: 0.25s; }
+
+    @keyframes fadeUp {
+      from { opacity: 0; transform: translateY(16px); }
+      to   { opacity: 1; transform: translateY(0); }
+    }
+
+    .card-label {
+      font-size: 11px;
+      font-weight: 700;
+      letter-spacing: 0.1em;
+      text-transform: uppercase;
+      color: var(--muted);
+      margin-bottom: 10px;
+    }
+
+    h2 {
+      font-family: 'DM Serif Display', serif;
+      font-size: 1.3rem;
+      color: var(--text);
+      margin-bottom: 12px;
+    }
+
+    p {
+      font-size: 15px;
+      color: #5C5248;
+      margin-bottom: 12px;
+    }
+
+    p:last-child { margin-bottom: 0; }
+
+    .highlight {
+      background: var(--accent-soft);
+      border-left: 3px solid var(--accent);
+      border-radius: 0 10px 10px 0;
+      padding: 14px 18px;
+      margin: 16px 0;
+      font-size: 14px;
+      color: var(--text);
+    }
+
+    .highlight strong {
+      color: var(--accent);
+    }
+
+    ul {
+      list-style: none;
+      padding: 0;
+      margin: 12px 0;
+    }
+
+    ul li {
+      padding: 6px 0 6px 24px;
+      position: relative;
+      font-size: 15px;
+      color: #5C5248;
+      border-bottom: 1px solid var(--border);
+    }
+
+    ul li:last-child { border-bottom: none; }
+
+    ul li::before {
+      content: '🌿';
+      position: absolute;
+      left: 0;
+      font-size: 13px;
+    }
+
+    a {
+      color: var(--accent);
+      text-decoration: none;
+      font-weight: 500;
+      border-bottom: 1px solid transparent;
+      transition: border-color 0.2s;
+    }
+
+    a:hover { border-bottom-color: var(--accent); }
+
+    footer {
+      text-align: center;
+      padding: 32px 24px;
+      color: var(--muted);
+      font-size: 13px;
+      border-top: 1px solid var(--border);
+      max-width: 680px;
+      margin: 0 auto;
+    }
+
+    .flower-divider {
+      text-align: center;
+      font-size: 18px;
+      letter-spacing: 8px;
+      margin: 8px 0 24px;
+      opacity: 0.5;
+    }
+  </style>
+</head>
+<body>
+
+<div class="stripe"></div>
+
+<header>
+  <div class="logo">
+    <span class="logo-icon">🌸</span>
+    <span class="logo-text">Happs</span>
+  </div>
+  <h1>Datenschutz&shy;erklärung</h1>
+  <p class="subtitle">Transparenz darüber, wie Happs mit deinen Daten umgeht.</p>
+  <span class="updated">Zuletzt aktualisiert: Mai 2025</span>
+</header>
+
+<main>
+
+  <div class="card">
+    <div class="card-label">Kurzfassung</div>
+    <h2>Das Wichtigste in einem Satz</h2>
+    <div class="highlight">
+      <strong>Happs speichert alle deine Daten ausschließlich lokal auf deinem Gerät.</strong> Es werden keine persönlichen Daten an Server übertragen, gespeichert oder weitergegeben.
+    </div>
+    <p>Happs ist eine persönliche App zur Ernährungsverfolgung. Sie wurde für den privaten Gebrauch entwickelt und ist nicht im App Store erhältlich.</p>
+  </div>
+
+  <div class="card">
+    <div class="card-label">Datenspeicherung</div>
+    <h2>Welche Daten werden gespeichert?</h2>
+    <p>Happs speichert folgende Daten ausschließlich lokal auf deinem Android-Gerät in einer verschlüsselten SQLite-Datenbank:</p>
+    <ul>
+      <li>Eingetragene Mahlzeiten und Lebensmittel</li>
+      <li>Kalorienziele und Einstellungen</li>
+      <li>Von WHOOP abgerufene Fitnessdaten (Kalorien, Recovery, Strain)</li>
+    </ul>
+    <p>Diese Daten verlassen dein Gerät zu keinem Zeitpunkt und werden nicht mit Dritten geteilt.</p>
+  </div>
+
+  <div class="card">
+    <div class="card-label">Drittanbieter</div>
+    <h2>Externe Dienste</h2>
+    <p>Happs kommuniziert mit folgenden externen Diensten:</p>
+    <ul>
+      <li><strong>Open Food Facts</strong> – Barcode-Suche und Nährwertdaten. Es werden nur Barcodes und Suchbegriffe übermittelt, keine persönlichen Daten. (<a href="https://world.openfoodfacts.org/terms-of-use" target="_blank">Datenschutz</a>)</li>
+      <li><strong>WHOOP Developer API</strong> – Abruf von Fitnessdaten mit deiner ausdrücklichen Zustimmung (OAuth 2.0). Der Zugriff kann jederzeit in der App oder direkt bei WHOOP widerrufen werden. (<a href="https://www.whoop.com/privacy-policy/" target="_blank">Datenschutz</a>)</li>
+    </ul>
+    <p>Es werden keine Analyse-Tools, Werbenetzwerke oder sonstigen Tracking-Dienste verwendet.</p>
+  </div>
+
+  <div class="card">
+    <div class="card-label">Berechtigungen</div>
+    <h2>Geräteberechtigungen</h2>
+    <ul>
+      <li><strong>Kamera</strong> – ausschließlich zum Scannen von Barcodes. Bilder werden nicht gespeichert oder übertragen.</li>
+      <li><strong>Internet</strong> – für Barcode-Suche (Open Food Facts) und WHOOP-Synchronisierung.</li>
+    </ul>
+  </div>
+
+  <div class="card">
+    <div class="card-label">Deine Rechte</div>
+    <h2>Kontrolle über deine Daten</h2>
+    <p>Da alle Daten lokal auf deinem Gerät gespeichert werden, hast du jederzeit volle Kontrolle:</p>
+    <ul>
+      <li>Einzelne Einträge können in der App gelöscht werden</li>
+      <li>Die WHOOP-Verbindung kann in den Einstellungen getrennt werden</li>
+      <li>Alle Daten werden durch Deinstallation der App vollständig gelöscht</li>
+    </ul>
+  </div>
+
+  <div class="card">
+    <div class="card-label">Kontakt</div>
+    <h2>Fragen?</h2>
+    <p>Happs ist eine private App ohne kommerziellen Betreiber. Bei Fragen zur Datenschutzerklärung kannst du dich unter <a href="mailto:ankapinki@googlemail.com">ankapinki@googlemail.com</a> melden.</p>
+  </div>
+
+</main>
+
+<footer>
+  <div class="flower-divider">🌸 🌿 🌼</div>
+  © 2025 Happs · Persönliche App · Alle Daten bleiben auf deinem Gerät
+</footer>
+
+</body>
+</html>
